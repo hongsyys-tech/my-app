@@ -1,0 +1,6 @@
+{
+  "name": "InhaTC Market (인하공전 마켓)",
+  "description": "인하공업전문대학 학우 전용 캠퍼스 직거래 마켓플레이스 — @itc.ac.kr 웹메일 인증, 스마트 시세 가이드, 안심 직거래 존 및 공강 시간 싱크",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
